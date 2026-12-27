@@ -1,0 +1,15 @@
+[package]
+name = "tam-z3"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+license = "Apache-2.0"
+description = "Pure-Rust, zero-dependency decoder for Tam (.z3) compressed embedding lookup tables (ZTAB3, ZTAB4, ZTAB5)."
+repository = "https://github.com/longhn91/tam-z3"
+homepage = "https://ngocchau.ap.vn"
+keywords = ["llm", "gguf", "compression", "embedding", "llama-cpp"]
+categories = ["compression", "encoding", "science"]
+
+[dependencies]
+
+[workspace]
